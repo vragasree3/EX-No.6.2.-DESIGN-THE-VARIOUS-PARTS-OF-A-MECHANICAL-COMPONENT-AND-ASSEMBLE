@@ -24,30 +24,45 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+1. Create a New Design:
+Open Autodesk Fusion 360, create a new design, and set the units to match the reference drawing.
+<img width="237" height="482" alt="Screenshot 2026-11-13 210155" src="https://github.com/user-attachments/assets/bbff2c0c-b2ae-4881-be18-bb7d377c529b" />
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+2.Sketch the seat:
+ Select the XY plane and sketch a rectangle for the seat. Apply the length and width dimensions from the drawing, then finish the sketch.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+3.Extrude the seat:
+ Use Extrude to give the seat its specified thickness. Keep the seat level and centered so the legs and backrest can be positioned from its edges.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+4.Create the legs:
+ Start a sketch on the underside of the seat. Draw four square or rectangular leg profiles near the seat corners, using the dimensions and offsets in the drawing. Extrude the profiles downward to the specified leg length. If creating separate components, make each leg a new component; if they are part of one solid, use Join.
+
+5.Create the backrest posts:
+ Sketch two upright post profiles at the rear edge of the seat. Extrude them upward to the height shown in the drawing. Shape the tops to match the rounded ends visible in the model, using Fillet or a rounded sketch profile as appropriate.
+
+6.Add the backrest rails:
+ On the backrest plane, sketch the horizontal rails between the two posts. Create the upper and lower rails at the positions shown, leaving the open gap between them. Extrude the rails to the required thickness and join them to the posts.
+
+7.Add edge details:
+ Apply any specified fillets or chamfers to the seat, legs, posts, and rails. Use the drawing dimensions for each radius or chamfer.
+
+8.Check the chair:
+ Use Inspect > Measure to check the seat size, thickness, leg length, overall height, post spacing, and rail positions against the drawing. Make sure the four legs meet the underside of the seat and both rails connect to the posts.
+ <img width="311" height="417" alt="Screenshot 2026-11-13 210611" src="https://github.com/user-attachments/assets/bacc2240-a945-419a-ac1f-05586291ba88" />
+
+9.Save the design:
+ Review the model from the front, side, and isometric views, then save the completed design.
+<img width="364" height="173" alt="Screenshot 2026-11-09 171520" src="https://github.com/user-attachments/assets/c07a07f6-0360-40b4-93c9-8c72a29e8ed4" />
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
 ## INPUT: 
-![image](https://user-images.githubusercontent.com/113594316/199641859-1ebade5e-7bb4-4047-aa4b-89ae1d934ba0.png)
+<img width="547" height="598" alt="Screenshot 2026-12-03 201331" src="https://github.com/user-attachments/assets/178d5193-04aa-4737-8540-ad717afc0d57" />
 
 ## OUTPUT:
+<img width="1008" height="707" alt="Screenshot 2026-12-03 202844" src="https://github.com/user-attachments/assets/f0391446-1a27-4f7b-9f65-53555dcc0cc5" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
